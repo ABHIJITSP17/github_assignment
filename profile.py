@@ -6,3 +6,7 @@ class Profile:
     def profile(name,age):
         print(name)
         print(age)
+# added profile pic feature
+def Profile_Pic(image):
+    pass
+
